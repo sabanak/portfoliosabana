@@ -1,0 +1,46 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.material-icons-outlined {
+  vertical-align: middle;
+  line-height: 1px;
+}
+
+.navbar-brand > .material-icons-outlined {
+  font-size: 40px;
+}
+
+.about > .material-icons-outlined {
+  font-size: 50px;
+}
+
+.card > img {
+  height: 250px;
+}
+
+.testimonial > img {
+  height: 50px;
+  width: 50px;
+}
+
+#map {
+  height: 300px;
+}
+
+/* Full-height mobile navbar */
+@media (max-width: 991.98px) {
+  /* Adjust for your desired breakpoint */
+  .navbar-collapse {
+    height: 100vh; /* Full height */
+    position: absolute; /* Position absolute */
+    top: 55px; /* Adjust based on navbar height */
+    left: 0; /* Align to the left */
+    background-color: #ffffff; /* Ensure it has a background color */
+    overflow-y: auto; /* Allow scrolling if the content is too long */
+    width: 70%;
+    text-align: center;
+  }
+}
