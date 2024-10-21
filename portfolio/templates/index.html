@@ -29,7 +29,7 @@
         <div class="container-fluid" >
           <a class="navbar-brand" href="/">
              <span class="material-icons-outlined me-1">laptop</span>
-            Sabana's Hub
+            Sabana's Creative Hub
           </a>
           <button
             type="button"
@@ -105,8 +105,7 @@
             <div class="row justify-content-center">
               <h2 class="fw-bold">About</h2>
               <p class="lead text-muted mb-5">
-                I am a freelance web developer who builds elegant, fast, and
-                scalable web applications.
+                I am a Python full stack developer who creates elegant, fast, and scalable web applications.
               </p>
             </div>
           </div>
@@ -118,8 +117,7 @@
                 </div>
                 <h5>Design</h5>
                 <p class="text-muted mb-0">
-                  I create beautiful, modern designs optimized for multiple
-                  color modes (light and dark themes).
+                  I focus on clean lines and intuitive layouts that enhance usability while making a striking visual impact.
                 </p>
               </div>
               <div class="col-lg-4 mx-auto mb-5">
@@ -361,7 +359,19 @@
 
     <!-- Bootstrap JS -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
-
+<script>
+    document.querySelectorAll('.navbar-nav .nav-link').forEach(link => {
+        link.addEventListener('click', () => {
+            const navbarCollapse = document.getElementById('navbarSupportedContent');
+            if (navbarCollapse.classList.contains('show')) {
+                navbarCollapse.classList.remove('show');
+                const navbarToggler = document.querySelector('.navbar-toggler');
+                navbarToggler.setAttribute('aria-expanded', 'false');
+                navbarToggler.classList.remove('collapsed');
+            }
+        });
+    });
+</script>
     <!-- Custom JS -->
     <script src="{%  static  'js/main.js' %}"></script>
   </body>
